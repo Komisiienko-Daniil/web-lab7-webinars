@@ -4,7 +4,7 @@ import { webinars, getTopics, filterWebinars, formatDateUk } from '../src/catalo
 
 // Для негативного тесту (гілка feature/failed-test) тимчасово змініть 9 на 99 у першому тесті.
 test('empty query and default topic return all webinars', () => {
-  assert.equal(filterWebinars(webinars, '', 'all').length, 99);
+  assert.equal(filterWebinars(webinars, '', 'all').length, 9);
 });
 
 test('search ignores case and surrounding spaces', () => {
