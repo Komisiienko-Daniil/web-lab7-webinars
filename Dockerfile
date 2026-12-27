@@ -9,4 +9,5 @@ RUN npm test && npm run build
 
 FROM nginx:alpine
 COPY --from=build /app/dist/ /usr/share/nginx/html/
+RUN chmod -R a+rX /usr/share/nginx/html
 EXPOSE 80
