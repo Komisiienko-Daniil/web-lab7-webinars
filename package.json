@@ -1,0 +1,14 @@
+{
+  "name": "webinars-catalog-v10",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Каталог вебінарів із пошуком та фільтрацією за тематикою (ЛР №7, Варіант 10)",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs"
+  }
+}

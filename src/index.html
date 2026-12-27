@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог вебінарів — Варіант 10</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">WEB-програмування · ЛР № 7 · Варіант 10</p>
+      <h1>Каталог вебінарів</h1>
+      <p class="subtitle">
+        Добірка навчальних онлайн-подій та записів із пошуком і фільтрацією за тематикою.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Пошук і фільтрація вебінарів">
+      <div class="control-group control-search">
+        <label for="search">Пошук (назва, спікер, рівень)</label>
+        <input
+          id="search"
+          type="search"
+          placeholder="Наприклад: Docker, SQL або Савченко"
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="control-group control-topic">
+        <label for="topic-filter">Фільтр за тематикою</label>
+        <select id="topic-filter">
+          <option value="all">Усі тематики</option>
+        </select>
+      </div>
+
+      <div class="control-actions">
+        <button id="reset-filters" type="button">Скинути фільтри</button>
+      </div>
+    </section>
+
+    <div class="status-bar">
+      <p id="status" role="status" aria-live="polite"></p>
+      <p id="active-filter" class="active-filter"></p>
+    </div>
+
+    <ul id="items" class="webinar-grid" aria-label="Список вебінарів"></ul>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">Вебінарів за заданими умовами не знайдено.</p>
+      <p class="empty-hint">Спробуйте змінити пошуковий запит або обрати іншу тематику.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ЧДТУ · Кафедра комп’ютерних наук та системного аналізу · Статичний застосунок (GitHub Pages / Docker Nginx)</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
